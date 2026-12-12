@@ -28,7 +28,6 @@ This sleeve case was designed to fix that. I showed Gemini photos of the closed 
 Files:
 
 - `stl/ti-talon-safety-sleeve-v6.stl` — current version
-- `stl/ti-talon-safety-sleeve-v3-deep.stl` — earlier deep version, for reference
 
 ## Safety notes
 
